@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-image: url("https://th.bing.com/th/id/R.48e495ed4601f7f53371c4a8473c0d7e?rik=B0D3ApRrbKMTcw&riu=http%3a%2f%2f3.bp.blogspot.com%2f-DWMXiqFQQsM%2fTn2j9xWAwyI%2fAAAAAAAAAE0%2fXpQA7OtDGTw%2fs1600%2famazing_nature_pictures%2b4.jpg&ehk=TAHk8bLex8VDRXFDa5Ny62QBjEV3Af1xIKXwgRGkupE%3d&risl=&pid=ImgRaw&r=0");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo-box {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 {
+    text-align: center;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.input-area {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+button {
+    background: #1d7c35;
+    color: white;
+    border: none;
+    font-weight: 600;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #145e28;
+    transform: scale(1.05);
+}
+
+ul {
+    margin-top: 18px;
+    list-style: none;
+}
+
+li {
+    background: rgba(255,255,255,0.25);
+    color: #082109;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: pop 0.4s;
+}
+
+@keyframes pop {
+    from { transform: scale(0.85); }
+    to { transform: scale(1); }
+}
+
+.delete-btn {
+    background: #b80000;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #8b0000;
+}
